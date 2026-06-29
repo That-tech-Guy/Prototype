@@ -1,0 +1,27 @@
+{
+    "student_name": "Ross",
+    "diagnostic_scores": {
+        "Flip flops": null,
+        "Registers": 23,
+        "Binary arithmetic": 44,
+        "Counters": 54,
+        "C File handling": 67,
+        "Trace tables": 64,
+        "Algorithms": null,
+        "Truth tables": null,
+        "Logic gates": 74,
+        "Algorithms and pseudocode": 74
+    },
+    "self_ratings": {
+        "Flip flops": 2,
+        "Registers": 1,
+        "Binary arithmetic": 4,
+        "Counters": null,
+        "C File handling": 4,
+        "Trace tables": null,
+        "Algorithms": 5,
+        "Truth tables": 5,
+        "Logic gates": 5,
+        "Algorithms and pseudocode": 5
+    }
+}

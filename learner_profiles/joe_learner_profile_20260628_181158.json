@@ -1,0 +1,27 @@
+{
+    "student_name": "Joe",
+    "diagnostic_scores": {
+        "Flip flops": 34,
+        "Registers": 23,
+        "Binary arithmetic": null,
+        "Counters": null,
+        "C File handling": null,
+        "Trace tables": null,
+        "Algorithms": null,
+        "Truth tables": null,
+        "Logic gates": null,
+        "Algorithms and pseudocode": null
+    },
+    "self_ratings": {
+        "Flip flops": 3,
+        "Registers": 3,
+        "Binary arithmetic": 3,
+        "Counters": 3,
+        "C File handling": 3,
+        "Trace tables": 3,
+        "Algorithms": 3,
+        "Truth tables": 3,
+        "Logic gates": 3,
+        "Algorithms and pseudocode": null
+    }
+}

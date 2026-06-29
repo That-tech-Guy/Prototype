@@ -1,0 +1,27 @@
+{
+    "student_name": "Test Student B",
+    "diagnostic_scores": {
+        "Flip flops": 72,
+        "Registers": 68,
+        "Binary arithmetic": 76,
+        "Counters": 70,
+        "C File handling": 66,
+        "Trace tables": 74,
+        "Algorithms": 78,
+        "Truth tables": 80,
+        "Logic gates": 77,
+        "Algorithms and pseudocode": 73
+    },
+    "self_ratings": {
+        "Flip flops": 2,
+        "Registers": 2,
+        "Binary arithmetic": 3,
+        "Counters": 2,
+        "C File handling": 2,
+        "Trace tables": 2,
+        "Algorithms": 2,
+        "Truth tables": 3,
+        "Logic gates": 2,
+        "Algorithms and pseudocode": 2
+    }
+}

@@ -1,0 +1,139 @@
+{
+    "topics": {
+        "Flip flops": {
+            "category": "Computer architecture",
+            "description": "Sequential logic circuits used to store one bit of data",
+            "prerequisites": [
+                "Logic gates",
+                "Truth tables"
+            ],
+            "remediation_activity": "Revise SR, JK and D flip-flops, then practise completing timing/state questions."
+        },
+        "Registers": {
+            "category": "Computer architecture",
+            "description": "Small high-speed storage locations inside the CPU",
+            "prerequisites": [
+                "Flip flops"
+            ],
+            "remediation_activity":"Review how flip-flops can be grouped to store multiple bits, then practise questions on CPU registers"
+        },
+        "Binary arithmetic": {
+            "category": "Data representation",
+            "description": "Binary addition, subtraction and related number operations",
+            "prerequisites": [],
+            "remediation_activity": "Practise binary addition and subtraction, including carrying and borrowing"
+        },
+        "Counters": {
+            "category": "Computer architecture",
+            "description":"Sequential circuits that move through a fixed sequence of states",
+            "prerequisites":[
+                "Flip flops",
+                "Binary arithmetic"
+            ],
+            "remediation_activity": "Revise binary counting and flip-flop behaviour, then practise counter state-sequence questions."
+        },
+        "C File handling": {
+            "category": "Programming",
+            "description": "Reading from and writing to files using C programming concepts",
+            "prerequisites": [
+                "Algorithms",
+                "Algorithms and pseudocode"
+            ],
+            "remediation_activity": "Practise opening, reading, writing and closing files using small C programming examples"
+        },
+        "Trace tables": {
+            "category": "Problem solving",
+            "description": "A method used to follow the values of variables through an algorithm",
+            "prerequisites": [
+                "Algorithms",
+                "Algorithms and pseudocode"
+            ],
+            "remediation_activity": "Complete trace tables for short algorithms involving variables, loops and decisions"
+        },
+        "Algorithms": {
+            "category": "Problem solving",
+            "description": "Step-by-step procedures for solving computational problems",
+            "prerequisites": [],
+            "remediation_activity": "Practise identifying inputs, processing steps and outputs for simple problemss"
+        },
+        "Truth tables": {
+            "category": "Computer architecture",
+            "description": "Tables used to show the output of logical expressions or circuits for all input combinations",
+            "prerequisites": [],
+            "remediation_activity": "Practise remmebering the rules for the following truth tables for AND, OR, NOT, NAND, NOR and drawing them."
+        },
+        "Logic gates": {
+            "category": "Computer architecture",
+            "description": "Electronic circuits that perform logical operations",
+            "prerequisites": [
+                "Truth tables"
+            ],
+            "remediation_activity": "Revise common logic gate symbols and match each gate with its truth table"
+        },
+        "Algorithms and pseudocode": {
+            "category": "Problem solving",
+            "description": "Writing structured algorithmic solutions using pseudocode notation",
+            "prerequisites": [
+                "Algorithms"
+            ],
+            "remediation_activity": "Write pseudocode solutions using sequence, selection and iteration"
+        }
+    },
+    "relationships": [
+        {
+            "from": "Truth tables",
+            "to": "Logic gates",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Logic gates",
+            "to": "Flip flops",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Truth tables",
+            "to": "Flip flops",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Flip flops",
+            "to": "Registers",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Flip flops",
+            "to": "Counters",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Binary arithmetic",
+            "to": "Counters",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Algorithms",
+            "to": "Algorithms and pseudocode",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Algorithms",
+            "to": "Trace tables",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Algorithms and pseudocode",
+            "to": "Trace tables",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Algorithms",
+            "to": "C File handling",
+            "relationship": "prerequisite"
+        },
+        {
+            "from": "Algorithms and pseudocode",
+            "to": "C File handling",
+            "relationship": "prerequisite"
+        }
+    ]
+}
